@@ -1,4 +1,4 @@
-# dshm-inner-mg-video · 0.1.3
+# 本机动效视频（dshm-inner-mg-video）
 
 在 DSHM 的「设置 → 插件」输入 `github:Presto-io/Presto-DSH-Plugin#main&path:/plugins/dshm-inner-mg-video`。安装后按管理器提示重启或重新加载。可在插件设置停用；已经导出的视频不会自动删除。
 

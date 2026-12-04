@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "本机动效视频（dshm-inner-mg-video）",
+    "description": "在鸿蒙本机逐帧渲染内置 Canvas2D 动画，无需浏览器，最高导出 4K60 MP4。"
+  }
+}

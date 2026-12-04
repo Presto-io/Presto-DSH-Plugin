@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Local Motion Video",
+    "description": "Render built-in Canvas2D animations on HarmonyOS and export up to 4K60 MP4 without a browser."
+  }
+}
