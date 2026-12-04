@@ -1,0 +1,12 @@
+{
+  "name": "dshm-inner-mg-video",
+  "version": "0.1.3",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {".": "./index.mjs", "./package.json": "./package.json", "./cordis.patch.yml": "./cordis.patch.yml"},
+  "engines": {"dsh": "0.2.3-alpha.3", "node": ">=22.15.0"},
+  "dependencies": {"canvaskit-wasm": "0.42.0", "h264-mp4-encoder": "1.0.12"},
+  "optionalDependencies": {"@ffmpeg/core": "0.12.10"},
+  "files": ["index.mjs", "worker.mjs", "render.mjs", "scene.mjs", "sync-sample.mjs", "verify.mjs", "verify-no-browser.mjs", "verify-profile.mjs", "plugin.test.mjs", "README.md", "cordis.patch.yml"],
+  "dsh": {"bundle": {"patch": "./cordis.patch.yml"}}
+}
